@@ -61,3 +61,11 @@ INSERT INTO preguntas (nivel_dificultad, numero_pregunta, total_aciertos, total_
 INSERT INTO preguntas (nivel_dificultad, numero_pregunta, total_aciertos, total_errores) VALUES (3, 3, 0, 0);
 INSERT INTO preguntas (nivel_dificultad, numero_pregunta, total_aciertos, total_errores) VALUES (3, 4, 0, 0);
 INSERT INTO preguntas (nivel_dificultad, numero_pregunta, total_aciertos, total_errores) VALUES (3, 5, 0, 0);
+
+INSERT INTO usuarios (nombre_usuario, hash_contr, id_rol, fecha_registro) 
+VALUES (
+    'Sergi', 
+    LOWER(CONVERT(VARCHAR(64), HASHBYTES('SHA2_256', '1234'), 2)), 
+    1, 
+    GETDATE()
+);
