@@ -1,0 +1,6 @@
+@jocs_dam05API_HostAddress = http://localhost:5191
+
+GET {{jocs_dam05API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
