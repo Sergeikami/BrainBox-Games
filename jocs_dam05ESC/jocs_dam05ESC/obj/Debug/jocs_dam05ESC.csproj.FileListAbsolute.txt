@@ -1,0 +1,4 @@
+C:\Users\graus\source\repos\jocs_dam05ESC\jocs_dam05ESC\obj\Debug\jocs_dam05ESC.csproj.AssemblyReference.cache
+C:\Users\graus\source\repos\jocs_dam05ESC\jocs_dam05ESC\obj\Debug\jocs_dam05ESC.Properties.Resources.resources
+C:\Users\graus\source\repos\jocs_dam05ESC\jocs_dam05ESC\obj\Debug\jocs_dam05ESC.csproj.GenerateResource.cache
+C:\Users\graus\source\repos\jocs_dam05ESC\jocs_dam05ESC\obj\Debug\jocs_dam05ESC.csproj.CoreCompileInputs.cache
